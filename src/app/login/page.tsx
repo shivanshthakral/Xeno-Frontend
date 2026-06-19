@@ -59,7 +59,7 @@ export default function LoginPage() {
           <div className="bg-indigo-600/20 p-3 rounded-2xl border border-indigo-500/30 flex items-center justify-center mb-4">
             <Brain className="w-10 h-10 text-indigo-400" />
           </div>
-          <h1 className="font-extrabold text-slate-100 text-3xl tracking-wide text-glow-indigo">Xeno CRM</h1>
+          <h1 className="font-extrabold text-slate-100 text-3xl tracking-wide text-glow-indigo">AI Powered CRM</h1>
           <p className="text-sm text-slate-400 mt-1.5 font-medium">AI-Native Customer Growth Engine</p>
         </div>
 

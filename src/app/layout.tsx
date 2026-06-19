@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Xeno AI Growth Command Center",
+  title: "AI Powered CRM Growth Command Center",
   description: "AI-Native CRM & Predictive Campaign Growth Engine",
 };
 

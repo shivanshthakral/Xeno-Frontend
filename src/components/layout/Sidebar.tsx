@@ -84,7 +84,7 @@ export default function Sidebar() {
           <Brain className="w-6 h-6 text-indigo-400" />
         </div>
         <div>
-          <h1 className="font-bold text-slate-100 text-lg tracking-wide">Xeno CRM</h1>
+          <h1 className="font-bold text-slate-100 text-lg tracking-wide">AI Powered CRM</h1>
           <p className="text-xs text-indigo-400 font-medium tracking-wider uppercase">AI Growth Engine</p>
         </div>
       </div>
@@ -148,7 +148,7 @@ export default function Sidebar() {
             <div className="flex items-center gap-1 mt-0.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
               <span className="text-[10px] text-slate-400 truncate">
-                {user?.email === 'reviewer@xeno.com' ? 'Reviewer Sandbox' : 'Active Account'}
+                {user?.email === 'reviewer@aipoweredcrm.com' ? 'Reviewer Sandbox' : 'Active Account'}
               </span>
             </div>
           </div>

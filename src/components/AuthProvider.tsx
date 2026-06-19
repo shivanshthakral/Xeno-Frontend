@@ -150,7 +150,7 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
   const loginAsReviewer = async () => {
     setLoading(true);
     setError(null);
-    const mockToken = 'mock-firebase-reviewer-AdminUser-reviewer@xeno.com';
+    const mockToken = 'mock-firebase-reviewer-AdminUser-reviewer@aipoweredcrm.com';
     try {
       const success = await fetchProfile(mockToken);
       if (success) {

@@ -114,7 +114,7 @@ export default function MarketingLandingPage() {
             <Brain className="w-6 h-6 text-indigo-400" />
           </div>
           <div>
-            <span className="font-extrabold text-slate-100 text-lg tracking-wide text-glow-indigo">Xeno</span>
+            <span className="font-extrabold text-slate-100 text-lg tracking-wide text-glow-indigo">AI Powered CRM</span>
             <span className="text-[10px] text-indigo-400 block font-bold tracking-wider uppercase -mt-0.5">Growth Intelligence</span>
           </div>
         </div>
@@ -343,7 +343,7 @@ export default function MarketingLandingPage() {
         <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <Brain className="w-4 h-4 text-indigo-500" />
-            <span className="font-semibold text-slate-400">Xeno Platform Inc. &copy; 2026</span>
+            <span className="font-semibold text-slate-400">AI Powered CRM &copy; 2026</span>
           </div>
           <p className="text-slate-500 font-medium">Built for High Growth SaaS Marketers. All rights reserved.</p>
         </div>

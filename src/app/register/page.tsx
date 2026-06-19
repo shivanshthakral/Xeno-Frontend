@@ -65,7 +65,7 @@ export default function RegisterPage() {
           <div className="bg-indigo-600/20 p-3 rounded-2xl border border-indigo-500/30 flex items-center justify-center mb-3">
             <Brain className="w-9 h-9 text-indigo-400" />
           </div>
-          <h1 className="font-extrabold text-slate-100 text-3xl tracking-wide text-glow-indigo">Xeno CRM</h1>
+          <h1 className="font-extrabold text-slate-100 text-3xl tracking-wide text-glow-indigo">AI Powered CRM</h1>
           <p className="text-sm text-slate-400 mt-1 font-medium">Create Growth Intelligence Account</p>
         </div>
 

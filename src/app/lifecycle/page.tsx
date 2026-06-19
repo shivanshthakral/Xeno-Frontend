@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
-import { useQuery } from '@tanstack/react-query';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Activity, 
@@ -14,6 +14,7 @@ import {
   RefreshCw
 } from 'lucide-react';
 import api from '../../services/api';
+import { socket } from '../../services/socket';
 
 interface CommLog {
   _id: string;
@@ -30,7 +31,27 @@ interface CommLog {
 }
 
 export default function LifecyclePage() {
+  const queryClient = useQueryClient();
   const [selectedCampaignId, setSelectedCampaignId] = useState<string>('');
+
+  // Establish Socket.io connection and real-time updates subscription
+  useEffect(() => {
+    // Attempt socket connection
+    socket.connect();
+
+    const handleCommunicationUpdate = (updatedComm: any) => {
+      console.log('[SOCKET] Received communication_update for campaign:', updatedComm.campaignId);
+      // Invalidate queries to refresh visually immediately
+      queryClient.invalidateQueries({ queryKey: ['campaignComms'] });
+    };
+
+    socket.on('communication_update', handleCommunicationUpdate);
+
+    return () => {
+      socket.off('communication_update', handleCommunicationUpdate);
+      socket.disconnect();
+    };
+  }, [queryClient]);
 
   // 1. Fetch campaigns list for dropdown selection
   const { data: campaigns } = useQuery({
